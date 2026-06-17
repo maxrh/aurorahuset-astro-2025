@@ -24,7 +24,7 @@ AuroraHuset er et trygt krisecenter for kvinder og børn, hvor du kan få støtt
 
 ## At bo på AuroraHuset
 
-AuroraHuset ligger på en fredelig landejendom omgivet af natur, store haver, lukkede gårdhaver og et lyst orangeri. Ejendommen rummer i alt 10 værelser – heraf ét til nattevagten – fordelt på et hoved hus og tilbygning.
+AuroraHuset ligger på en fredelig landejendom omgivet af natur, store haver, lukkede gårdhaver og et lyst orangeri. Ejendommen rummer flere værelser – heraf ét til nattevagten – fordelt på et hoved hus og tilbygning.
 
 Der er skole, indkøb og offentlig transport inden for ca. 2,5 km. Ejendommen er sikret med alarm, videoovervågning og adgangskontrol, så alle kan føle sig trygge.
 
