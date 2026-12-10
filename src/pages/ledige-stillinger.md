@@ -2,7 +2,9 @@
 title: Ledige stillinger
 layout: ~/layouts/MarkdownLayout.astro
 ---
-Vi søger en erfaren pædagog som vores kollega: [Pædagog](https://Aurorahuset.reqruiting.com/job.aspx?id=29144)
+Vi søger en erfaren socialrådgiver som vores kollega: [Socialrådgiver](https://Aurorahuset.reqruiting.com/job.aspx?id=30224)
+
+[Søg jobbet som socialrådgiver](https://Aurorahuset.reqruiting.com/Pages/Application/Apply.aspx?id=30224)
 
 Vi søger 2 til 3 weekendvagter:  [Weekendpersonale](https://Aurorahuset.reqruiting.com/job.aspx?id=25468)
 
